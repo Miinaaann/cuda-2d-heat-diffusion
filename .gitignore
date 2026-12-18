@@ -1,0 +1,8 @@
+heat_diffusion_2d
+*.exe
+*.bin
+*.o
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
